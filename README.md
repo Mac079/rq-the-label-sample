@@ -1,1 +1,0 @@
-# rq-the-label-sample
